@@ -41,7 +41,7 @@ export const EDUCATION = [
   {
     degree: "Senior Secondary (Class XII) - Science Stream",
     institution: "St.Fidelis College",
-    year: "2019 - 2021",
+    year: "2020 - 2021",
     description:
       "Specialized in Physics, Chemistry, and Mathematics",
   },
